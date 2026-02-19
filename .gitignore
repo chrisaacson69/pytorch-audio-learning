@@ -205,3 +205,35 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# ===== Project-specific exclusions =====
+
+# Additional virtual environment names
+env1/
+
+# Claude Code
+.claude/
+
+# Audio / media files (generated outputs, sample data)
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# Visual Studio / IDE files
+.vs/
+.vscode/
+*.suo
+*.user
+*.pyproj
+*.sln
+
+# PyTorch model checkpoints (large binaries)
+*.pt
+*.pth
+*.ckpt
+
+# Data directories
+data/
+datasets/
